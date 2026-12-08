@@ -35,3 +35,7 @@ Public repo under ArvtekEarn + skill directories, same as malt-replies. Kill: <3
 ## Exposure
 He is an EPSO candidate: a free, unsigned tool built only on published facts is low risk, but it is still EPSO prep
 under an org he controls. His call before public.
+
+## Directory edition (8 Dec 2026)
+Branch `directory`: no script and no tests (Anthropic's plugin directory refuses scripts from unverified
+organisations). SKILL.md tells Claude to make the same measurements itself. Keep it in step with `main`.

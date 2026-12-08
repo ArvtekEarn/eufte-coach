@@ -1,7 +1,7 @@
 {
   "name": "eufte-coach",
   "displayName": "EUFTE Coach",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Practise and mark the EPSO written test (EUFTE): practice assignments from EU sources, marking on the five official criteria, and a style checker. EN, FR, DE. Unofficial.",
   "author": {
     "name": "ArvtekEarn",
